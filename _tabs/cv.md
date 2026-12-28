@@ -1,4 +1,3 @@
-<!-- fullWidth: false tocVisible: false tableWrap: true -->
 ---
 layout: page
 icon: fas fa-file-alt
